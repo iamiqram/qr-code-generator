@@ -1,0 +1,2 @@
+Run the command "npm i qr-image inquirer" to intall the two nmp package qr-image and inquirer
+and then "node index.js" in your IDE terminal in the particular folder location,, and you are ready to go ,,
